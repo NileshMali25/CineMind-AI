@@ -2,6 +2,10 @@
 
 CineMind AI analyzes a movie paragraph and returns structured movie details, a summary, themes, and key highlights.
 
+## Live demo
+
+[Open CineMind AI](https://cinemind-ai-dfsa.onrender.com)
+
 ## Features
 
 - Extracts the movie title, release year, genre, director, cast, characters, rating, and language.
