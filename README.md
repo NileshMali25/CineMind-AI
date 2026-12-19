@@ -50,3 +50,12 @@ python -m uvicorn web:app --reload
 ```
 
 Open the local URL printed by Uvicorn in your browser.
+
+## Deploy on Render
+
+1. In the Render Dashboard, create a new Blueprint and select the `CineMind-AI` GitHub repository.
+2. Render reads `render.yaml` and creates the web service.
+3. Enter your `GROQ_API_KEY` when prompted for the unsynced secret.
+4. Deploy the service and open the `onrender.com` URL shown in the dashboard.
+
+The Blueprint uses Render's free web-service plan. Free services can spin down when idle, so the first request after inactivity may take longer.
