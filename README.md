@@ -2,6 +2,29 @@
 
 CineMind AI analyzes a movie paragraph and returns structured movie details, a summary, themes, and key highlights.
 
+## Features
+
+- Extracts the movie title, release year, genre, director, cast, characters, rating, and language.
+- Summarizes the main plot and movie story.
+- Identifies themes and messages, and lists key highlights.
+- Displays the structured analysis in a responsive web interface.
+
+## How it works
+
+1. Enter a movie paragraph in the CineMind AI web page.
+2. The browser sends it to the FastAPI `/analyze` endpoint.
+3. The backend runs `structured.py`, which sends the paragraph to the Groq-hosted GPT-OSS model through LangChain.
+4. `PydanticOutputParser` validates the model response against the movie schema.
+5. The backend returns the structured result, and the page displays the movie details, summary, themes, and highlights.
+
+## Tech stack
+
+- **Frontend:** HTML, CSS, and JavaScript
+- **Backend:** Python, FastAPI, and Uvicorn
+- **Structured data:** Pydantic and LangChain's `PydanticOutputParser`
+- **LLM provider/model:** Groq, `openai/gpt-oss-120b`
+- **Configuration:** `python-dotenv` for loading the API key
+
 ## Setup
 
 From the project directory, create and activate a virtual environment, then install the dependencies:
