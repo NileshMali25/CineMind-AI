@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101114">
+    <title>CineMind AI | Movie analysis</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="CineMind AI home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span class="brand-name">CineMind AI</span>
+        </a>
+        <span class="topbar-label">MOVIE ANALYSIS</span>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <p class="eyebrow">A CLOSER LOOK AT CINEMA</p>
+          <h1 id="page-title">Every story has <span>layers.</span></h1>
+          <p class="intro-copy">
+            Turn a movie paragraph into a thoughtful, structured breakdown.
+          </p>
+        </section>
+
+        <section class="workspace" aria-label="Movie paragraph analysis">
+          <form id="analysis-form">
+            <label for="movie-paragraph">Movie paragraph</label>
+            <p class="field-help">Paste the paragraph you want CineMind AI to analyze.</p>
+            <textarea
+              id="movie-paragraph"
+              name="movie-paragraph"
+              rows="8"
+              placeholder="Paste a movie description or paragraph here..."
+              required
+            ></textarea>
+            <div class="form-footer">
+              <span class="form-note">Your analysis will appear below.</span>
+              <button id="analyze-button" type="submit">
+                <span id="button-label">Analyze paragraph</span>
+                <span class="button-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </form>
+
+          <p id="status" class="status" role="status" aria-live="polite" hidden>
+            Analyzing your paragraph...
+          </p>
+          <p id="error-message" class="error-message" role="alert" hidden></p>
+
+          <section id="result" class="result" aria-labelledby="result-title" hidden>
+            <div class="result-heading">
+              <p class="eyebrow">THE BREAKDOWN</p>
+              <h2 id="result-title">Your movie analysis</h2>
+            </div>
+            <div id="result-content" class="result-content"></div>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>CineMind AI</span>
+        <span>Movie information, summaries, and key highlights</span>
+      </footer>
+    </div>
+  </body>
+</html>
